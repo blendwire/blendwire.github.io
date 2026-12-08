@@ -1,3 +1,10 @@
 node_modules/
 dist/
 .announce/
+
+# Added by backup (caches / >95MB GitHub limit)
+*.jks
+*.keystore
+keystore.properties
+key.properties
+.env
